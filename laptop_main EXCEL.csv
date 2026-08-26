@@ -1,0 +1,13 @@
+,,,,,,study_effectiveness,(All)
+Row Labels,Sum of total_Scores,,Row Labels,Sum of engagement_level,,total_Scores,(All)
+0-1,261324,,1-5,1493,,,
+2-3,386184,,6-10,1094,,Row Labels,Sum of performance_cluster
+4-5,217821,,11-15,3036,,0-1,329
+6-7,136801,,16-20,3721,,2-3,494
+8-10,92638,,21-25,5678,,4-5,258
+Grand Total,1094768,,26-30,8012,,6-7,204
+,,,31-35,10416,,8-10,191
+,,,36-40,498,,Grand Total,1476
+,,,41-45,726,,,
+,,,46-50,1326,,,
+,,,Grand Total,36000,,,
